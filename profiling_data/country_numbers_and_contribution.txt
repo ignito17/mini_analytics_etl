@@ -1,0 +1,84 @@
+Country       frequency   country_revenue               
+------------  ----------  ------------------------------
+Australia     1259        137077.27                     
+
+Austria       401         10154.32                      
+
+Bahrain       19          548.4                         
+
+Belgium       2069        40910.96                      
+
+Brazil        32          1143.6                        
+
+Canada        151         3666.38                       
+
+Channel Isla  758         20086.29                      
+nds                                                     
+
+Country       1           0                             
+
+Cyprus        622         12946.29                      
+
+Czech Republ  30          707.72                        
+ic                                                      
+
+Denmark       389         18768.14                      
+
+EIRE          8196        263276.82                     
+
+European Com  61          1291.75                       
+munity                                                  
+
+Finland       695         22326.74                      
+
+France        8557        197403.9                      
+
+Germany       9495        221698.21                     
+
+Greece        146         4710.52                       
+
+Hong Kong     288         10117.04                      
+
+Iceland       182         4310.0                        
+
+Israel        297         7907.82                       
+
+Italy         803         16890.51                      
+
+Japan         358         35340.62                      
+
+Lebanon       45          1693.88                       
+
+Lithuania     35          1661.06                       
+
+Malta         127         2505.47                       
+
+Netherlands   2371        284661.54                     
+
+Norway        1086        35163.46                      
+
+Poland        341         7213.14                       
+
+Portugal      1519        29367.02                      
+
+RSA           58          1002.31                       
+
+Saudi Arabia  10          131.17                        
+
+Singapore     229         9120.39                       
+
+Spain         2533        54774.58                      
+
+Sweden        462         36595.91                      
+
+Switzerland   2002        56385.35                      
+
+USA           291         1730.92                       
+
+United Arab   68          1902.28                       
+Emirates                                                
+
+United Kingd  495478      8187806.364                   
+om                                                      
+
+Unspecified   446         4749.79                       
